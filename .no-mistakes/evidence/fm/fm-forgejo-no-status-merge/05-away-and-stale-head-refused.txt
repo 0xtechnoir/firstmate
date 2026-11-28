@@ -1,0 +1,12 @@
+$ bin/fm-afk-contract.sh enter --words "merge task-t4"
+[exit 0]
+$ bin/fm-pr-merge.sh task-t4 https://localhost/fixture/fixture-repo/pulls/4 --allow-no-pipeline
+error: --allow-no-pipeline is attended-only; while the away-posture record exists a GitLab merge requires a successful head pipeline and a Forgejo merge a successful combined commit status
+[exit 2]
+$ bin/fm-afk-contract.sh exit
+[exit 2]
+$ bin/fm-pr-merge.sh task-t4 https://localhost/fixture/fixture-repo/pulls/4 --allow-no-pipeline --expected-head 1e57f02be6e593f78430665286913bdfb50ad7bb
+error: --allow-no-pipeline is attended-only; while the away-posture record exists a GitLab merge requires a successful head pipeline and a Forgejo merge a successful combined commit status
+[exit 2]
+--- live Forgejo state of PR #4 afterwards
+{"number":4,"state":"open","merged":false,"head":"33cbd1cda1ffabeadb19009eac4628de37599bb3"}

@@ -1,0 +1,19 @@
+$ bin/fm-pr-merge.sh task-t4 https://localhost/fixture/fixture-repo/pulls/4 --allow-no-pipeline
+armed: state/task-t4.check.sh
+verified: https://localhost/fixture/fixture-repo/pulls/4 is open and mergeable at head 33cbd1cda1ffabeadb19009eac4628de37599bb3, with no commit statuses, waived by --allow-no-pipeline
+[exit 0]
+--- tea calls made by the helper (real tea, logged by a passthrough wrapper)
+tea api --login fm-fixture --repo fixture/fixture-repo /repos/{owner}/{repo}
+tea api --login fm-fixture --repo fixture/fixture-repo /repos/{owner}/{repo}/pulls/4
+tea api --login fm-fixture --repo fixture/fixture-repo /repos/{owner}/{repo}/commits/33cbd1cda1ffabeadb19009eac4628de37599bb3/status?limit=50&page=1
+tea api --login fm-fixture --repo fixture/fixture-repo -X POST /repos/{owner}/{repo}/pulls/4/merge -f Do=merge -f head_commit_id=33cbd1cda1ffabeadb19009eac4628de37599bb3
+tea api --login fm-fixture --repo fixture/fixture-repo /repos/{owner}/{repo}/pulls/4
+--- live Forgejo state of PR #4 afterwards
+{"number":4,"state":"closed","merged":true,"head":"33cbd1cda1ffabeadb19009eac4628de37599bb3"}
+--- task-t4.meta
+window=fm-task-t4
+worktree=/tmp/fm-lab.Xcqrad/wt-t4
+project=/tmp/fm-lab.Xcqrad/projects/fixture-repo
+kind=ship
+mode=no-mistakes
+pr=https://localhost/fixture/fixture-repo/pulls/4

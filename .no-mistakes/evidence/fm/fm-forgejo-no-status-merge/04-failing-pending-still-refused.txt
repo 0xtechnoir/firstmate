@@ -1,0 +1,13 @@
+$ bin/fm-pr-merge.sh task-t2 https://localhost/fixture/fixture-repo/pulls/2 --allow-no-pipeline
+armed: state/task-t2.check.sh
+error: refusing to merge https://localhost/fixture/fixture-repo/pulls/2
+  - the combined commit status is "failure", not success
+[exit 1]
+$ bin/fm-pr-merge.sh task-t3 https://localhost/fixture/fixture-repo/pulls/3 --allow-no-pipeline
+armed: state/task-t3.check.sh
+error: refusing to merge https://localhost/fixture/fixture-repo/pulls/3
+  - the combined commit status is "pending", not success
+[exit 1]
+--- live Forgejo state of PR #2 and #3 afterwards
+{"number":2,"state":"open","merged":false}
+{"number":3,"state":"open","merged":false}

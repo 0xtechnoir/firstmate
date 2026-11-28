@@ -1,0 +1,9 @@
+$ bin/fm-afk-contract.sh archive   (captain back: away record removed)
+[exit 0]
+$ bin/fm-pr-merge.sh task-t4 https://localhost/fixture/fixture-repo/pulls/4 --allow-no-pipeline --expected-head 1e57f02be6e593f78430665286913bdfb50ad7bb
+armed: state/task-t4.check.sh
+error: refusing to merge https://localhost/fixture/fixture-repo/pulls/4
+  - the live head is "33cbd1cda1ffabeadb19009eac4628de37599bb3", not the expected head 1e57f02be6e593f78430665286913bdfb50ad7bb
+[exit 1]
+--- live Forgejo state of PR #4 afterwards
+{"number":4,"state":"open","merged":false,"head":"33cbd1cda1ffabeadb19009eac4628de37599bb3"}

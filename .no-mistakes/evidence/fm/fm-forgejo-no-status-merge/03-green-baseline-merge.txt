@@ -1,0 +1,24 @@
+$ bin/fm-pr-merge.sh task-t5 https://localhost/fixture/fixture-repo/pulls/5
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+armed: state/task-t5.check.sh
+verified: https://localhost/fixture/fixture-repo/pulls/5 is open and mergeable, with a successful combined status at head 412f0433fd1097cf86a961ea45db21575b5cf66b
+[exit 0]
+--- task-t5.meta (green) vs task-t1.meta (waived), task id/paths normalized
+IDENTICAL metadata shape
+contributions.check-trust
+contributions.check.sh
+task-t1.check.sh
+task-t1.merge-authority
+task-t1.meta
+task-t1.pr-poll
+task-t1.pr-poll-merge-notified
+task-t1.pr-poll-registration
+task-t2.meta
+task-t3.meta
+task-t4.meta
+task-t5.check.sh
+task-t5.merge-authority
+task-t5.meta
+task-t5.pr-poll
+task-t5.pr-poll-merge-notified
+task-t5.pr-poll-registration

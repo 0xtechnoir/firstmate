@@ -1,0 +1,14 @@
+$ bin/fm-pr-merge.sh task-t1 https://localhost/fixture/fixture-repo/pulls/1 --allow-no-pipeline
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+armed: state/task-t1.check.sh
+verified: https://localhost/fixture/fixture-repo/pulls/1 is open and mergeable at head 1e57f02be6e593f78430665286913bdfb50ad7bb, with no commit statuses, waived by --allow-no-pipeline
+[exit 0]
+--- task-t1.meta after merge
+window=fm-task-t1
+worktree=/tmp/fm-lab.Xcqrad/wt-t1
+project=/tmp/fm-lab.Xcqrad/projects/fixture-repo
+kind=ship
+mode=no-mistakes
+pr=https://localhost/fixture/fixture-repo/pulls/1
+--- live Forgejo PR #1 record
+{"state":"closed","merged":true,"head_sha":"1e57f02be6e593f78430665286913bdfb50ad7bb","merge_commit_sha":"108b3e0cbf020e877e0bdf41da11d0541cd43e2c"}
